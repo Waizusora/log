@@ -1,0 +1,24 @@
+--------- beginning of main
+12-29 23:05:19.964 16488 16488 I FloweryLocale: LOCALE_WRAP requested=en applied=en
+12-29 23:05:19.964 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=en applied=en
+12-29 23:05:20.267  1533  1548 I ActivityTaskManager: Displayed com.waizusora.flowery/.MainActivity for user 0: +382ms
+12-29 23:05:24.993 16488 16488 I FloweryLocale: LANGUAGE_SELECTION previous=en selected=id persisted=id destination=SETTINGS settingsPage=APPEARANCE
+12-29 23:05:24.993 16488 16488 I ActivityThread: Schedule relaunch activity: com.waizusora.flowery.MainActivity
+12-29 23:05:25.038 16488 16488 I FloweryLocale: LOCALE_WRAP requested=id applied=in
+12-29 23:05:25.038 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=id applied=in
+12-29 23:05:40.584 16488 16488 I FloweryLocale: LANGUAGE_SELECTION previous=id selected=en persisted=en destination=SETTINGS settingsPage=APPEARANCE
+12-29 23:05:40.584 16488 16488 I ActivityThread: Schedule relaunch activity: com.waizusora.flowery.MainActivity
+12-29 23:05:40.615 16488 16488 I FloweryLocale: LOCALE_WRAP requested=en applied=en
+12-29 23:05:40.615 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=en applied=en
+12-29 23:05:42.831 16488 16488 I FloweryLocale: LANGUAGE_SELECTION previous=en selected=system persisted=system destination=SETTINGS settingsPage=APPEARANCE
+12-29 23:05:42.831 16488 16488 I ActivityThread: Schedule relaunch activity: com.waizusora.flowery.MainActivity
+12-29 23:05:42.859 16488 16488 I FloweryLocale: LOCALE_WRAP requested=system applied=en_GB
+12-29 23:05:42.860 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=system applied=en_GB
+12-29 23:05:44.815 16488 16488 I FloweryLocale: LANGUAGE_SELECTION previous=system selected=id persisted=id destination=SETTINGS settingsPage=APPEARANCE
+12-29 23:05:44.815 16488 16488 I ActivityThread: Schedule relaunch activity: com.waizusora.flowery.MainActivity
+12-29 23:05:44.841 16488 16488 I FloweryLocale: LOCALE_WRAP requested=id applied=in
+12-29 23:05:44.842 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=id applied=in
+12-29 23:05:47.923 16488 16488 I FloweryLocale: LANGUAGE_SELECTION previous=id selected=en persisted=en destination=SETTINGS settingsPage=APPEARANCE
+12-29 23:05:47.923 16488 16488 I ActivityThread: Schedule relaunch activity: com.waizusora.flowery.MainActivity
+12-29 23:05:47.977 16488 16488 I FloweryLocale: LOCALE_WRAP requested=en applied=en
+12-29 23:05:47.977 16488 16488 I FloweryLocale: ACTIVITY_BASE_CONTEXT requested=en applied=en
